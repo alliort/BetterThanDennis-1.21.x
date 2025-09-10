@@ -1,0 +1,43 @@
+{
+	"schemaVersion": 1,
+	"id": "betterthanwolves2",
+	"version": "${version}",
+	"name": "BetterThanDennis",
+	"description": "Better than Wolves 2 (Unofficial). Makes Minecraft a living hell to play.",
+	"authors": [
+		"SACTeam, scb786, (Tutorial by) Kaupenjoe!"
+	],
+	"contact": {
+		"homepage": "https://steamcommunity.com/id/alliort/"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/betterthanwolves2/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.sacteam.betterthanwolves2.BetterThanDennis"
+		],
+		"client": [
+			"com.sacteam.betterthanwolves2.BetterThanDennisClient"
+		],
+		"fabric-datagen": [
+			"com.sacteam.betterthanwolves2.BetterThanDennisDataGenerator"
+		]
+	},
+	"mixins": [
+		"betterthanwolves2.mixins.json",
+		{
+			"config": "betterthanwolves2.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
